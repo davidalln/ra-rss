@@ -5,10 +5,20 @@
     <link>https://pitchfork.com/reviews/albums/</link>
     <description>Pitchfork album reviews with artist, album art, and description</description>
     <language>en</language>
-    <lastBuildDate>Sat, 28 Nov 2026 02:31:18 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 16:41:01 GMT</lastBuildDate>
     <ttl>480</ttl>
     <atom:link href="https://pitchfork.com/reviews/albums/" rel="self" type="application/rss+xml"/>
     
+  <item>
+    <title>Various Artists – La Ola Nocturna: Experimental Songs &amp; Deviant Pop From the Spanish ’80s</title>
+    <link>https://pitchfork.com/reviews/albums/various-artists-la-ola-nocturna-experimental-songs-and-deviant-pop-from-the-spanish-80s/</link>
+    <guid isPermaLink="true">https://pitchfork.com/reviews/albums/various-artists-la-ola-nocturna-experimental-songs-and-deviant-pop-from-the-spanish-80s/</guid>
+    <pubDate>Sat, 28 Nov 2026 05:00:00 +0000</pubDate>
+    <enclosure url="https://media.pitchfork.com/photos/6b04602d03ced2e43b60b771/16:9/w_1280,c_limit/La%20Ola%20Nocturna.jpg" type="image/jpeg" length="0"/>
+    <description><![CDATA[<p>The third in a series dedicated to the Spanish pop vanguard of the 1980s captures a moment when Franco’s dictatorship gave way to an explosion of youthful creativity across post-punk, new wave, and more.</p>
+<img src="https://media.pitchfork.com/photos/6b04602d03ced2e43b60b771/16:9/w_1280,c_limit/La%20Ola%20Nocturna.jpg" alt="La Ola Nocturna: Experimental Songs &amp; Deviant Pop From the Spanish ’80s cover"/>
+<img src="https://media.pitchfork.com/photos/6b04602d03ced2e43b60b771/16:9/w_1280,c_limit/La%20Ola%20Nocturna.jpg" alt="La Ola Nocturna: Experimental Songs &amp; Deviant Pop From the Spanish ’80s cover"/>]]></description>
+  </item>
   <item>
     <title>Liz Harris – Music for Two Films About Water</title>
     <link>https://pitchfork.com/reviews/albums/liz-harris-music-for-two-films-about-water/</link>
@@ -288,16 +298,6 @@
     <description><![CDATA[<p>The prolific Los Angeles saxophonist’s latest album is a curveball, trading his typically jazz-adjacent turf for a fantasy land of Auto-Tuned sing-rapping, hip-hop beats, and dragon slaying.</p>
 <img src="https://media.pitchfork.com/photos/6af743ede1ccc152eeb10913/16:9/w_1280,c_limit/Sam%20Gendel%20-%20Advanced%20White%20Trash.jpg" alt="Advanced White Trash cover"/>
 <img src="https://media.pitchfork.com/photos/6af743ede1ccc152eeb10913/16:9/w_1280,c_limit/Sam%20Gendel%20-%20Advanced%20White%20Trash.jpg" alt="Advanced White Trash cover"/>]]></description>
-  </item>
-  <item>
-    <title>Blackhaine – Saints in the Wethouse</title>
-    <link>https://pitchfork.com/reviews/albums/blackhaine-saints-in-the-wethouse/</link>
-    <guid isPermaLink="true">https://pitchfork.com/reviews/albums/blackhaine-saints-in-the-wethouse/</guid>
-    <pubDate>Mon, 16 Nov 2026 05:00:00 +0000</pubDate>
-    <enclosure url="https://media.pitchfork.com/photos/6af72a073b980032c8f00453/16:9/w_1280,c_limit/Blackhaine%20-%20Saints%20in%20the%20Wethous.jpg" type="image/jpeg" length="0"/>
-    <description><![CDATA[<p>The Lancashire rapper’s debut album is a noise-rap juggernaut of overwhelming bass and anguished bloodletting, the fullest expression yet of his theatrical sensibility.</p>
-<img src="https://media.pitchfork.com/photos/6af72a073b980032c8f00453/16:9/w_1280,c_limit/Blackhaine%20-%20Saints%20in%20the%20Wethous.jpg" alt="Saints in the Wethouse cover"/>
-<img src="https://media.pitchfork.com/photos/6af72a073b980032c8f00453/16:9/w_1280,c_limit/Blackhaine%20-%20Saints%20in%20the%20Wethous.jpg" alt="Saints in the Wethouse cover"/>]]></description>
   </item>
   </channel>
 </rss>
