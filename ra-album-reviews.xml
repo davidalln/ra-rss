@@ -6,10 +6,20 @@
     <link>https://ra.co/reviews</link>
     <description>Latest album, EP and single reviews from Resident Advisor</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 09:54:55 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 10:07:35 GMT</lastBuildDate>
     <ttl>10</ttl>
     <atom:link href="https://ra.co/reviews" rel="self" type="application/rss+xml"/>
     
+  <item>
+    <title>Burial – Shy Occult / Laters [Album]</title>
+    <link>https://ra.co/reviews/36365</link>
+    <guid isPermaLink="true">https://ra.co/reviews/36365</guid>
+    <pubDate>Thu, 03 Dec 2026 10:50:16 GMT</pubDate>
+    
+    
+    <enclosure url="https://static.ra.co/images/reviews/2026/artwork-440x440-cover.jpg" type="image/jpeg" length="0"/>
+    <description><![CDATA[]]></description>
+  </item>
   <item>
     <title>Picture – Uuuuuuuu [Album]</title>
     <link>https://ra.co/reviews/36364</link>
