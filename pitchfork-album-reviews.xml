@@ -5,10 +5,20 @@
     <link>https://pitchfork.com/reviews/albums/</link>
     <description>Pitchfork album reviews with artist, album art, and description</description>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 02:19:07 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 16:52:48 GMT</lastBuildDate>
     <ttl>480</ttl>
     <atom:link href="https://pitchfork.com/reviews/albums/" rel="self" type="application/rss+xml"/>
     
+  <item>
+    <title>Various Artists – Grand Theft Auto VI: The Album (Deluxe Edition)</title>
+    <link>https://pitchfork.com/reviews/albums/various-artists-grand-theft-auto-vi-the-album-deluxe-edition/</link>
+    <guid isPermaLink="true">https://pitchfork.com/reviews/albums/various-artists-grand-theft-auto-vi-the-album-deluxe-edition/</guid>
+    <pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+    <enclosure url="https://media.pitchfork.com/photos/6b131469922845a52de49e72/16:9/w_1280,c_limit/Grand%20Theft%20Auto%20VI%20The%20Album%20Deluxe%20Edition.jpg" type="image/jpeg" length="0"/>
+    <description><![CDATA[<p>Lana Del Rey, Travis Scott, 100 gecs, and many more contribute unreleased songs to soundtrack the monocultural event of the year. It’s a snapshot of what’s popular now and what will be popular for years to come.</p>
+<img src="https://media.pitchfork.com/photos/6b131469922845a52de49e72/16:9/w_1280,c_limit/Grand%20Theft%20Auto%20VI%20The%20Album%20Deluxe%20Edition.jpg" alt="Grand Theft Auto VI: The Album (Deluxe Edition) cover"/>
+<img src="https://media.pitchfork.com/photos/6b131469922845a52de49e72/16:9/w_1280,c_limit/Grand%20Theft%20Auto%20VI%20The%20Album%20Deluxe%20Edition.jpg" alt="Grand Theft Auto VI: The Album (Deluxe Edition) cover"/>]]></description>
+  </item>
   <item>
     <title>Slayyyter – wor$t man in america</title>
     <link>https://pitchfork.com/reviews/albums/slayyyter-worst-man-in-america/</link>
@@ -288,16 +298,6 @@
     <description><![CDATA[<p>The singer-songwriter tells stories of strange and solitary women cast out by society: murderers, sex workers, and schemers determined to secure their freedom by any means.</p>
 <img src="https://media.pitchfork.com/photos/6b005ab1e17d93d83598572b/16:9/w_1280,c_limit/Sheherazaad%20-%20Khudgarzi.jpg" alt="Khudgarzi cover"/>
 <img src="https://media.pitchfork.com/photos/6b005ab1e17d93d83598572b/16:9/w_1280,c_limit/Sheherazaad%20-%20Khudgarzi.jpg" alt="Khudgarzi cover"/>]]></description>
-  </item>
-  <item>
-    <title>Mariah Carey – Glitter</title>
-    <link>https://pitchfork.com/reviews/albums/mariah-carey-glitter/</link>
-    <guid isPermaLink="true">https://pitchfork.com/reviews/albums/mariah-carey-glitter/</guid>
-    <pubDate>Sun, 22 Nov 2026 05:00:00 +0000</pubDate>
-    <enclosure url="https://media.pitchfork.com/photos/6b00602902cabd14213c4964/16:9/w_1280,c_limit/mariah%20carey-%20glitter%202001%20album%20art.jpg" type="image/jpeg" length="0"/>
-    <description><![CDATA[<p>Each Sunday, Pitchfork takes an in-depth look at a significant album from the past, and any record not in our archives is eligible. Today, we revisit the superstar’s infamous eighth album and film soundtrack, an effervescent blend of retro synth-pop, aughties hip-hop, and piano balladry with legendary baggage.</p>
-<img src="https://media.pitchfork.com/photos/6b00602902cabd14213c4964/16:9/w_1280,c_limit/mariah%20carey-%20glitter%202001%20album%20art.jpg" alt="Glitter cover"/>
-<img src="https://media.pitchfork.com/photos/6b00602902cabd14213c4964/16:9/w_1280,c_limit/mariah%20carey-%20glitter%202001%20album%20art.jpg" alt="Glitter cover"/>]]></description>
   </item>
   </channel>
 </rss>
