@@ -5,10 +5,20 @@
     <link>https://pitchfork.com/reviews/albums/</link>
     <description>Pitchfork album reviews with artist, album art, and description</description>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 01:31:32 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 16:52:53 GMT</lastBuildDate>
     <ttl>480</ttl>
     <atom:link href="https://pitchfork.com/reviews/albums/" rel="self" type="application/rss+xml"/>
     
+  <item>
+    <title>American Music Club – Everclear</title>
+    <link>https://pitchfork.com/reviews/albums/american-music-club-everclear/</link>
+    <guid isPermaLink="true">https://pitchfork.com/reviews/albums/american-music-club-everclear/</guid>
+    <pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
+    <enclosure url="https://media.pitchfork.com/photos/6b131b121c5953f24fad7b54/16:9/w_1280,c_limit/American%20Music%20Club%20Everclear.jpg" type="image/jpeg" length="0"/>
+    <description><![CDATA[<p>Each Sunday, Pitchfork takes an in-depth look at a significant album from the past, and any record not in our archives is eligible. Today, we revisit the San Francisco band’s extraordinary breakthrough, a deathly yet warmhearted ’90s rock album that sounds like it’s coming apart at the seams.</p>
+<img src="https://media.pitchfork.com/photos/6b131b121c5953f24fad7b54/16:9/w_1280,c_limit/American%20Music%20Club%20Everclear.jpg" alt="Everclear cover"/>
+<img src="https://media.pitchfork.com/photos/6b131b121c5953f24fad7b54/16:9/w_1280,c_limit/American%20Music%20Club%20Everclear.jpg" alt="Everclear cover"/>]]></description>
+  </item>
   <item>
     <title>Various Artists – Grand Theft Auto VI: The Album (Deluxe Edition)</title>
     <link>https://pitchfork.com/reviews/albums/various-artists-grand-theft-auto-vi-the-album-deluxe-edition/</link>
@@ -288,16 +298,6 @@
     <description><![CDATA[<p>MJ Lenderman, Circuit des Yeux, Flock of Dimes, and more lend their voices to stripped-down versions of songs from this year’s Punching the Clown on a new EP that continues the remarkable transformation of Lambchop.</p>
 <img src="https://media.pitchfork.com/photos/6ae0b6bc01eb9afa5af3bfda/16:9/w_1280,c_limit/demoed.jpg" alt="Demoed EP cover"/>
 <img src="https://media.pitchfork.com/photos/6ae0b6bc01eb9afa5af3bfda/16:9/w_1280,c_limit/demoed.jpg" alt="Demoed EP cover"/>]]></description>
-  </item>
-  <item>
-    <title>Sheherazaad – Khudgarzi</title>
-    <link>https://pitchfork.com/reviews/albums/sheherazaad-khudgarzi/</link>
-    <guid isPermaLink="true">https://pitchfork.com/reviews/albums/sheherazaad-khudgarzi/</guid>
-    <pubDate>Mon, 23 Nov 2026 05:00:00 +0000</pubDate>
-    <enclosure url="https://media.pitchfork.com/photos/6b005ab1e17d93d83598572b/16:9/w_1280,c_limit/Sheherazaad%20-%20Khudgarzi.jpg" type="image/jpeg" length="0"/>
-    <description><![CDATA[<p>The singer-songwriter tells stories of strange and solitary women cast out by society: murderers, sex workers, and schemers determined to secure their freedom by any means.</p>
-<img src="https://media.pitchfork.com/photos/6b005ab1e17d93d83598572b/16:9/w_1280,c_limit/Sheherazaad%20-%20Khudgarzi.jpg" alt="Khudgarzi cover"/>
-<img src="https://media.pitchfork.com/photos/6b005ab1e17d93d83598572b/16:9/w_1280,c_limit/Sheherazaad%20-%20Khudgarzi.jpg" alt="Khudgarzi cover"/>]]></description>
   </item>
   </channel>
 </rss>
