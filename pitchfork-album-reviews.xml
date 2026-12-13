@@ -5,10 +5,20 @@
     <link>https://pitchfork.com/reviews/albums/</link>
     <description>Pitchfork album reviews with artist, album art, and description</description>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 23:46:26 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 23:33:41 GMT</lastBuildDate>
     <ttl>480</ttl>
     <atom:link href="https://pitchfork.com/reviews/albums/" rel="self" type="application/rss+xml"/>
     
+  <item>
+    <title>Kraftwerk – Ralf &amp; Florian</title>
+    <link>https://pitchfork.com/reviews/albums/kraftwerk-ralf-and-florian/</link>
+    <guid isPermaLink="true">https://pitchfork.com/reviews/albums/kraftwerk-ralf-and-florian/</guid>
+    <pubDate>Sun, 13 Dec 2026 05:00:00 +0000</pubDate>
+    <enclosure url="https://media.pitchfork.com/photos/6b1c0b8964ca11b9d752bce9/16:9/w_1280,c_limit/Kraftwerk%20Ralf%20and%20Florian.jpeg" type="image/jpeg" length="0"/>
+    <description><![CDATA[<p>Each Sunday, Pitchfork takes an in-depth look at a significant album from the past, and any record not in our archives is eligible. Today, we revisit the auspicious 1973 album that presented the German artists in a state of motion, touching on new age, minimalism, and exotica, with previews of the pop innovators they would soon become.</p>
+<img src="https://media.pitchfork.com/photos/6b1c0b8964ca11b9d752bce9/16:9/w_1280,c_limit/Kraftwerk%20Ralf%20and%20Florian.jpeg" alt="Ralf &amp; Florian cover"/>
+<img src="https://media.pitchfork.com/photos/6b1c0b8964ca11b9d752bce9/16:9/w_1280,c_limit/Kraftwerk%20Ralf%20and%20Florian.jpeg" alt="Ralf &amp; Florian cover"/>]]></description>
+  </item>
   <item>
     <title>Silkworm – Firewater (30th Anniversary Edition)</title>
     <link>https://pitchfork.com/reviews/albums/silkworm-firewater-30th-anniversary-edition/</link>
@@ -288,16 +298,6 @@
     <description><![CDATA[<p>The band led by Geese guitarist Emily Green and Sunflower Bean drummer Olive Faber cuts loose with no-frills rock music on its pleasantly familiar second album.</p>
 <img src="https://media.pitchfork.com/photos/6b1073d7adce08839c83760f/16:9/w_1280,c_limit/Star&#x27;s%20Revenge%20Star&#x27;s%20Revenge%20II.jpg" alt="Star’s Revenge II cover"/>
 <img src="https://media.pitchfork.com/photos/6b1073d7adce08839c83760f/16:9/w_1280,c_limit/Star&#x27;s%20Revenge%20Star&#x27;s%20Revenge%20II.jpg" alt="Star’s Revenge II cover"/>]]></description>
-  </item>
-  <item>
-    <title>Lorenzo Senni – All Ages</title>
-    <link>https://pitchfork.com/reviews/albums/lorenzo-senni-all-ages/</link>
-    <guid isPermaLink="true">https://pitchfork.com/reviews/albums/lorenzo-senni-all-ages/</guid>
-    <pubDate>Thu, 03 Dec 2026 05:02:00 +0000</pubDate>
-    <enclosure url="https://media.pitchfork.com/photos/6b10383b15b6a90594effb58/16:9/w_1280,c_limit/Lorenzo%20Senni%20-%20All%20Ages.jpg" type="image/jpeg" length="0"/>
-    <description><![CDATA[<p>Departing from the clinically deconstructed trance he’s best known for, the Italian electronic musician embraces the spirit of emo on an album paying tribute to his hardcore and skateboarding roots.</p>
-<img src="https://media.pitchfork.com/photos/6b10383b15b6a90594effb58/16:9/w_1280,c_limit/Lorenzo%20Senni%20-%20All%20Ages.jpg" alt="All Ages cover"/>
-<img src="https://media.pitchfork.com/photos/6b10383b15b6a90594effb58/16:9/w_1280,c_limit/Lorenzo%20Senni%20-%20All%20Ages.jpg" alt="All Ages cover"/>]]></description>
   </item>
   </channel>
 </rss>
