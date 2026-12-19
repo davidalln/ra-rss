@@ -5,10 +5,20 @@
     <link>https://pitchfork.com/reviews/albums/</link>
     <description>Pitchfork album reviews with artist, album art, and description</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 23:25:33 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 13:55:09 GMT</lastBuildDate>
     <ttl>480</ttl>
     <atom:link href="https://pitchfork.com/reviews/albums/" rel="self" type="application/rss+xml"/>
     
+  <item>
+    <title>Joanne Robertson – Wildflower</title>
+    <link>https://pitchfork.com/reviews/albums/joanne-robertson-wildflower/</link>
+    <guid isPermaLink="true">https://pitchfork.com/reviews/albums/joanne-robertson-wildflower/</guid>
+    <pubDate>Sat, 19 Dec 2026 05:00:00 +0000</pubDate>
+    <enclosure url="https://media.pitchfork.com/photos/6b22dd715c99273ca0539f79/16:9/w_1280,c_limit/Joanne%20Robertson%20-%20Wildflower%20album%20art.jpg" type="image/jpeg" length="0"/>
+    <description><![CDATA[<p>On a new vinyl reissue of a 2016 album, the British singer-songwriter and Dean Blunt associate plumbs the murkier depths of her mysterious style.</p>
+<img src="https://media.pitchfork.com/photos/6b22dd715c99273ca0539f79/16:9/w_1280,c_limit/Joanne%20Robertson%20-%20Wildflower%20album%20art.jpg" alt="Wildflower cover"/>
+<img src="https://media.pitchfork.com/photos/6b22dd715c99273ca0539f79/16:9/w_1280,c_limit/Joanne%20Robertson%20-%20Wildflower%20album%20art.jpg" alt="Wildflower cover"/>]]></description>
+  </item>
   <item>
     <title>Cameron Winter / Dave Harrington – Heavy Metal Redux</title>
     <link>https://pitchfork.com/reviews/albums/cameron-winter-dave-harrington-heavy-metal-redux/</link>
@@ -298,16 +308,6 @@
     <description><![CDATA[<p>On his latest record, the New York rapper flips through punk and shoegaze loops, emotional highs and lows, and regional styles, but stays anchored in his gruff, braggadocious personality.</p>
 <img src="https://media.pitchfork.com/photos/6b180cae51c0da93673ef27f/16:9/w_1280,c_limit/Polo%20Perks-3500.jpg" alt="3500 cover"/>
 <img src="https://media.pitchfork.com/photos/6b180cae51c0da93673ef27f/16:9/w_1280,c_limit/Polo%20Perks-3500.jpg" alt="3500 cover"/>]]></description>
-  </item>
-  <item>
-    <title>Cleo Sol – Gentlewoman</title>
-    <link>https://pitchfork.com/reviews/albums/cleo-sol-gentlewoman/</link>
-    <guid isPermaLink="true">https://pitchfork.com/reviews/albums/cleo-sol-gentlewoman/</guid>
-    <pubDate>Wed, 09 Dec 2026 05:00:00 +0000</pubDate>
-    <enclosure url="https://media.pitchfork.com/photos/6b184db551c0da93673ef9fa/16:9/w_1280,c_limit/Cleo%20Sol%20Gentlewoman.jpg" type="image/jpeg" length="0"/>
-    <description><![CDATA[<p>As she continues her mainstream ascent, the London soul singer embraces a wearied yet grateful tone, but the vagueness of her songwriting sometimes undercuts her grand performances.</p>
-<img src="https://media.pitchfork.com/photos/6b184db551c0da93673ef9fa/16:9/w_1280,c_limit/Cleo%20Sol%20Gentlewoman.jpg" alt="Gentlewoman cover"/>
-<img src="https://media.pitchfork.com/photos/6b184db551c0da93673ef9fa/16:9/w_1280,c_limit/Cleo%20Sol%20Gentlewoman.jpg" alt="Gentlewoman cover"/>]]></description>
   </item>
   </channel>
 </rss>
