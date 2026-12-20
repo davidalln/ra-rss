@@ -5,10 +5,20 @@
     <link>https://pitchfork.com/reviews/albums/</link>
     <description>Pitchfork album reviews with artist, album art, and description</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 22:51:03 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 14:09:07 GMT</lastBuildDate>
     <ttl>480</ttl>
     <atom:link href="https://pitchfork.com/reviews/albums/" rel="self" type="application/rss+xml"/>
     
+  <item>
+    <title>Van Morrison – Veedon Fleece</title>
+    <link>https://pitchfork.com/reviews/albums/van-morrison-veedon-fleece/</link>
+    <guid isPermaLink="true">https://pitchfork.com/reviews/albums/van-morrison-veedon-fleece/</guid>
+    <pubDate>Sun, 20 Dec 2026 05:00:00 +0000</pubDate>
+    <enclosure url="https://media.pitchfork.com/photos/6b2411e868e9dd4e6e39a27e/16:9/w_1280,c_limit/Van%20Morrison%20Veedon%20Fleece.jpg" type="image/jpeg" length="0"/>
+    <description><![CDATA[<p>Each Sunday, Pitchfork takes an in-depth look at a significant album from the past, and any record not in our archives is eligible. Today, we revisit a mystical and brokenhearted masterpiece by the Irish singer, working at the peak of his powers.</p>
+<img src="https://media.pitchfork.com/photos/6b2411e868e9dd4e6e39a27e/16:9/w_1280,c_limit/Van%20Morrison%20Veedon%20Fleece.jpg" alt="Veedon Fleece cover"/>
+<img src="https://media.pitchfork.com/photos/6b2411e868e9dd4e6e39a27e/16:9/w_1280,c_limit/Van%20Morrison%20Veedon%20Fleece.jpg" alt="Veedon Fleece cover"/>]]></description>
+  </item>
   <item>
     <title>Joanne Robertson – Wildflower</title>
     <link>https://pitchfork.com/reviews/albums/joanne-robertson-wildflower/</link>
@@ -298,16 +308,6 @@
     <description><![CDATA[<p>A set of durational drone pieces for bassoon and cello highlights the intense focus of the late French composer’s work.</p>
 <img src="https://media.pitchfork.com/photos/6b182e66e45a4a7db51e5150/16:9/w_1280,c_limit/Eliane%20Radigue%20-%20Occam%20XIII,%20Occam%20River%20XI,%20Occam%20V%20.jpg" alt="Occam XIII, Occam River XI, Occam V cover"/>
 <img src="https://media.pitchfork.com/photos/6b182e66e45a4a7db51e5150/16:9/w_1280,c_limit/Eliane%20Radigue%20-%20Occam%20XIII,%20Occam%20River%20XI,%20Occam%20V%20.jpg" alt="Occam XIII, Occam River XI, Occam V cover"/>]]></description>
-  </item>
-  <item>
-    <title>Polo Perks – 3500</title>
-    <link>https://pitchfork.com/reviews/albums/polo-perks-3500/</link>
-    <guid isPermaLink="true">https://pitchfork.com/reviews/albums/polo-perks-3500/</guid>
-    <pubDate>Wed, 09 Dec 2026 05:01:00 +0000</pubDate>
-    <enclosure url="https://media.pitchfork.com/photos/6b180cae51c0da93673ef27f/16:9/w_1280,c_limit/Polo%20Perks-3500.jpg" type="image/jpeg" length="0"/>
-    <description><![CDATA[<p>On his latest record, the New York rapper flips through punk and shoegaze loops, emotional highs and lows, and regional styles, but stays anchored in his gruff, braggadocious personality.</p>
-<img src="https://media.pitchfork.com/photos/6b180cae51c0da93673ef27f/16:9/w_1280,c_limit/Polo%20Perks-3500.jpg" alt="3500 cover"/>
-<img src="https://media.pitchfork.com/photos/6b180cae51c0da93673ef27f/16:9/w_1280,c_limit/Polo%20Perks-3500.jpg" alt="3500 cover"/>]]></description>
   </item>
   </channel>
 </rss>
