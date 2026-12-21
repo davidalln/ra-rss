@@ -5,10 +5,20 @@
     <link>https://pitchfork.com/reviews/albums/</link>
     <description>Pitchfork album reviews with artist, album art, and description</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 23:09:49 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 17:40:47 GMT</lastBuildDate>
     <ttl>480</ttl>
     <atom:link href="https://pitchfork.com/reviews/albums/" rel="self" type="application/rss+xml"/>
     
+  <item>
+    <title>xaviersobased – Mo Control aka Moken Trol EP</title>
+    <link>https://pitchfork.com/reviews/albums/xaviersobased-mo-control-aka-moken-trol-ep/</link>
+    <guid isPermaLink="true">https://pitchfork.com/reviews/albums/xaviersobased-mo-control-aka-moken-trol-ep/</guid>
+    <pubDate>Mon, 21 Dec 2026 05:00:00 +0000</pubDate>
+    <enclosure url="https://media.pitchfork.com/photos/6b2582f30b097c804baab050/16:9/w_1280,c_limit/xaviersobased%20Mo%20Control%20aka%20Moken%20Trol.jpg" type="image/jpeg" length="0"/>
+    <description><![CDATA[<p>On a brief EP following his major label debut, the New York rapper revisits the unhinged sound of his early work with newfound ferocity and paranoia.</p>
+<img src="https://media.pitchfork.com/photos/6b2582f30b097c804baab050/16:9/w_1280,c_limit/xaviersobased%20Mo%20Control%20aka%20Moken%20Trol.jpg" alt="Mo Control aka Moken Trol EP cover"/>
+<img src="https://media.pitchfork.com/photos/6b2582f30b097c804baab050/16:9/w_1280,c_limit/xaviersobased%20Mo%20Control%20aka%20Moken%20Trol.jpg" alt="Mo Control aka Moken Trol EP cover"/>]]></description>
+  </item>
   <item>
     <title>Van Morrison – Veedon Fleece</title>
     <link>https://pitchfork.com/reviews/albums/van-morrison-veedon-fleece/</link>
@@ -298,16 +308,6 @@
     <description><![CDATA[<p>The UK producer’s latest meditation on rave nostalgia stretches two tracks of ghostly breaks and crumbling 2-step grooves to epic, sprawling—some might say meandering—extremes.</p>
 <img src="https://media.pitchfork.com/photos/6b183496d0e64860184616ca/16:9/w_1280,c_limit/Burial%20-%20Shy%20Occult%20Laters%20EP.jpg" alt="Shy Occult / Laters EP cover"/>
 <img src="https://media.pitchfork.com/photos/6b183496d0e64860184616ca/16:9/w_1280,c_limit/Burial%20-%20Shy%20Occult%20Laters%20EP.jpg" alt="Shy Occult / Laters EP cover"/>]]></description>
-  </item>
-  <item>
-    <title>Éliane Radigue – Occam XIII, Occam River XI, Occam V</title>
-    <link>https://pitchfork.com/reviews/albums/eliane-radigue-occam-xiii-occam-river-xi-occam-v/</link>
-    <guid isPermaLink="true">https://pitchfork.com/reviews/albums/eliane-radigue-occam-xiii-occam-river-xi-occam-v/</guid>
-    <pubDate>Wed, 09 Dec 2026 05:02:00 +0000</pubDate>
-    <enclosure url="https://media.pitchfork.com/photos/6b182e66e45a4a7db51e5150/16:9/w_1280,c_limit/Eliane%20Radigue%20-%20Occam%20XIII,%20Occam%20River%20XI,%20Occam%20V%20.jpg" type="image/jpeg" length="0"/>
-    <description><![CDATA[<p>A set of durational drone pieces for bassoon and cello highlights the intense focus of the late French composer’s work.</p>
-<img src="https://media.pitchfork.com/photos/6b182e66e45a4a7db51e5150/16:9/w_1280,c_limit/Eliane%20Radigue%20-%20Occam%20XIII,%20Occam%20River%20XI,%20Occam%20V%20.jpg" alt="Occam XIII, Occam River XI, Occam V cover"/>
-<img src="https://media.pitchfork.com/photos/6b182e66e45a4a7db51e5150/16:9/w_1280,c_limit/Eliane%20Radigue%20-%20Occam%20XIII,%20Occam%20River%20XI,%20Occam%20V%20.jpg" alt="Occam XIII, Occam River XI, Occam V cover"/>]]></description>
   </item>
   </channel>
 </rss>
