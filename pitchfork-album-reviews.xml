@@ -5,10 +5,20 @@
     <link>https://pitchfork.com/reviews/albums/</link>
     <description>Pitchfork album reviews with artist, album art, and description</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 01:59:28 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 15:37:47 GMT</lastBuildDate>
     <ttl>480</ttl>
     <atom:link href="https://pitchfork.com/reviews/albums/" rel="self" type="application/rss+xml"/>
     
+  <item>
+    <title>Girl Ultra – RRRomeo</title>
+    <link>https://pitchfork.com/reviews/albums/girl-ultra-rrromeo/</link>
+    <guid isPermaLink="true">https://pitchfork.com/reviews/albums/girl-ultra-rrromeo/</guid>
+    <pubDate>Tue, 22 Dec 2026 05:00:00 +0000</pubDate>
+    <enclosure url="https://media.pitchfork.com/photos/6b24213a68dfde3444e4fa03/16:9/w_1280,c_limit/Girl%20Ultra-Rrromeo%202.jpg" type="image/jpeg" length="0"/>
+    <description><![CDATA[<p>The Mexican singer’s latest release, co-produced with Chromeo, is a manifesto on desire that combines moody, funk-infused pop with tales of hookups and fantasies.</p>
+<img src="https://media.pitchfork.com/photos/6b24213a68dfde3444e4fa03/16:9/w_1280,c_limit/Girl%20Ultra-Rrromeo%202.jpg" alt="RRRomeo cover"/>
+<img src="https://media.pitchfork.com/photos/6b24213a68dfde3444e4fa03/16:9/w_1280,c_limit/Girl%20Ultra-Rrromeo%202.jpg" alt="RRRomeo cover"/>]]></description>
+  </item>
   <item>
     <title>xaviersobased – Mo Control aka Moken Trol EP</title>
     <link>https://pitchfork.com/reviews/albums/xaviersobased-mo-control-aka-moken-trol-ep/</link>
@@ -298,16 +308,6 @@
     <description><![CDATA[<p>The London-born, Paris-based songwriter reimagines her stark folk sound on her bigger, brighter second album, with chamber-pop arrangements and an appearance from Sufjan Stevens.</p>
 <img src="https://media.pitchfork.com/photos/6b19a6725f7148be3bb4d501/16:9/w_1280,c_limit/3000x3000bb-100-1.jpg" alt="Mammoth cover"/>
 <img src="https://media.pitchfork.com/photos/6b19a6725f7148be3bb4d501/16:9/w_1280,c_limit/3000x3000bb-100-1.jpg" alt="Mammoth cover"/>]]></description>
-  </item>
-  <item>
-    <title>Burial – Shy Occult / Laters EP</title>
-    <link>https://pitchfork.com/reviews/albums/burial-shy-occult-laters-ep/</link>
-    <guid isPermaLink="true">https://pitchfork.com/reviews/albums/burial-shy-occult-laters-ep/</guid>
-    <pubDate>Wed, 09 Dec 2026 05:03:00 +0000</pubDate>
-    <enclosure url="https://media.pitchfork.com/photos/6b183496d0e64860184616ca/16:9/w_1280,c_limit/Burial%20-%20Shy%20Occult%20Laters%20EP.jpg" type="image/jpeg" length="0"/>
-    <description><![CDATA[<p>The UK producer’s latest meditation on rave nostalgia stretches two tracks of ghostly breaks and crumbling 2-step grooves to epic, sprawling—some might say meandering—extremes.</p>
-<img src="https://media.pitchfork.com/photos/6b183496d0e64860184616ca/16:9/w_1280,c_limit/Burial%20-%20Shy%20Occult%20Laters%20EP.jpg" alt="Shy Occult / Laters EP cover"/>
-<img src="https://media.pitchfork.com/photos/6b183496d0e64860184616ca/16:9/w_1280,c_limit/Burial%20-%20Shy%20Occult%20Laters%20EP.jpg" alt="Shy Occult / Laters EP cover"/>]]></description>
   </item>
   </channel>
 </rss>
