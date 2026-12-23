@@ -5,10 +5,20 @@
     <link>https://pitchfork.com/reviews/albums/</link>
     <description>Pitchfork album reviews with artist, album art, and description</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 00:13:12 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 15:35:41 GMT</lastBuildDate>
     <ttl>480</ttl>
     <atom:link href="https://pitchfork.com/reviews/albums/" rel="self" type="application/rss+xml"/>
     
+  <item>
+    <title>Matilda Tjäder – Shelf Life</title>
+    <link>https://pitchfork.com/reviews/albums/matilda-tjader-shelf-life/</link>
+    <guid isPermaLink="true">https://pitchfork.com/reviews/albums/matilda-tjader-shelf-life/</guid>
+    <pubDate>Wed, 23 Dec 2026 05:00:00 +0000</pubDate>
+    <enclosure url="https://media.pitchfork.com/photos/6b2953c807c244649377d6f5/16:9/w_1280,c_limit/Matilda%20Tja%CC%88der%20Shelf%20Life.jpg" type="image/jpeg" length="0"/>
+    <description><![CDATA[<p>The Swedish multidisciplinary artist’s latest work is a prescient and elegiac album about consumerism that plays like an anarchist poetry reading hosted by compulsive shoppers.</p>
+<img src="https://media.pitchfork.com/photos/6b2953c807c244649377d6f5/16:9/w_1280,c_limit/Matilda%20Tja%CC%88der%20Shelf%20Life.jpg" alt="Shelf Life cover"/>
+<img src="https://media.pitchfork.com/photos/6b2953c807c244649377d6f5/16:9/w_1280,c_limit/Matilda%20Tja%CC%88der%20Shelf%20Life.jpg" alt="Shelf Life cover"/>]]></description>
+  </item>
   <item>
     <title>Girl Ultra – RRRomeo</title>
     <link>https://pitchfork.com/reviews/albums/girl-ultra-rrromeo/</link>
@@ -298,16 +308,6 @@
     <description><![CDATA[<p>​​The Empath singer’s first solo album is rooted in sturdy songwriting and memorable hooks, juxtaposing noisy experiments with stripped-down love songs.</p>
 <img src="https://media.pitchfork.com/photos/6b180b3be45a4a7db51e4b59/16:9/w_1280,c_limit/Catherine%20Elicson-River%20of%20Fat2.jpg" alt="River of Fat cover"/>
 <img src="https://media.pitchfork.com/photos/6b180b3be45a4a7db51e4b59/16:9/w_1280,c_limit/Catherine%20Elicson-River%20of%20Fat2.jpg" alt="River of Fat cover"/>]]></description>
-  </item>
-  <item>
-    <title>Flora Hibberd – Mammoth</title>
-    <link>https://pitchfork.com/reviews/albums/flora-hibberd-mammoth/</link>
-    <guid isPermaLink="true">https://pitchfork.com/reviews/albums/flora-hibberd-mammoth/</guid>
-    <pubDate>Thu, 10 Dec 2026 05:00:00 +0000</pubDate>
-    <enclosure url="https://media.pitchfork.com/photos/6b19a6725f7148be3bb4d501/16:9/w_1280,c_limit/3000x3000bb-100-1.jpg" type="image/jpeg" length="0"/>
-    <description><![CDATA[<p>The London-born, Paris-based songwriter reimagines her stark folk sound on her bigger, brighter second album, with chamber-pop arrangements and an appearance from Sufjan Stevens.</p>
-<img src="https://media.pitchfork.com/photos/6b19a6725f7148be3bb4d501/16:9/w_1280,c_limit/3000x3000bb-100-1.jpg" alt="Mammoth cover"/>
-<img src="https://media.pitchfork.com/photos/6b19a6725f7148be3bb4d501/16:9/w_1280,c_limit/3000x3000bb-100-1.jpg" alt="Mammoth cover"/>]]></description>
   </item>
   </channel>
 </rss>
