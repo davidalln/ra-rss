@@ -5,10 +5,20 @@
     <link>https://pitchfork.com/reviews/albums/</link>
     <description>Pitchfork album reviews with artist, album art, and description</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 23:45:28 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 14:44:42 GMT</lastBuildDate>
     <ttl>480</ttl>
     <atom:link href="https://pitchfork.com/reviews/albums/" rel="self" type="application/rss+xml"/>
     
+  <item>
+    <title>Sebadoh – Harmacy (30th Anniversary Expanded Edition)</title>
+    <link>https://pitchfork.com/reviews/albums/sebadoh-harmacy-30th-anniversary-expanded-edition/</link>
+    <guid isPermaLink="true">https://pitchfork.com/reviews/albums/sebadoh-harmacy-30th-anniversary-expanded-edition/</guid>
+    <pubDate>Sat, 26 Dec 2026 05:00:00 +0000</pubDate>
+    <enclosure url="https://media.pitchfork.com/photos/6b29552c78625bc9c1f7480a/16:9/w_1280,c_limit/Sebadoh%20Harmacy%20(30th%20Anniversary%20Expanded%20Edition).jpg" type="image/jpeg" length="0"/>
+    <description><![CDATA[<p>Conceived in hope of a mainstream breakthrough, the indie rock band’s intimate and messy 1996 album gets the reissue treatment with a bonus disc of alternative takes and live recordings.</p>
+<img src="https://media.pitchfork.com/photos/6b29552c78625bc9c1f7480a/16:9/w_1280,c_limit/Sebadoh%20Harmacy%20(30th%20Anniversary%20Expanded%20Edition).jpg" alt="Harmacy (30th Anniversary Expanded Edition) cover"/>
+<img src="https://media.pitchfork.com/photos/6b29552c78625bc9c1f7480a/16:9/w_1280,c_limit/Sebadoh%20Harmacy%20(30th%20Anniversary%20Expanded%20Edition).jpg" alt="Harmacy (30th Anniversary Expanded Edition) cover"/>]]></description>
+  </item>
   <item>
     <title>Matilda Tjäder – Shelf Life</title>
     <link>https://pitchfork.com/reviews/albums/matilda-tjader-shelf-life/</link>
@@ -298,16 +308,6 @@
     <description><![CDATA[<p>Teaming with producer Statik Selektah, the Atlanta rapper sounds relaxed and self-assured on his latest album. It’s a good hang.</p>
 <img src="https://media.pitchfork.com/photos/6b1994e95a77fd4597eed923/16:9/w_1280,c_limit/3000x3000bb-100.jpg" alt="Playaz Only Live Once cover"/>
 <img src="https://media.pitchfork.com/photos/6b1994e95a77fd4597eed923/16:9/w_1280,c_limit/3000x3000bb-100.jpg" alt="Playaz Only Live Once cover"/>]]></description>
-  </item>
-  <item>
-    <title>Catherine Elicson – River of Fat</title>
-    <link>https://pitchfork.com/reviews/albums/catherine-elicson-river-of-fat/</link>
-    <guid isPermaLink="true">https://pitchfork.com/reviews/albums/catherine-elicson-river-of-fat/</guid>
-    <pubDate>Thu, 10 Dec 2026 05:01:00 +0000</pubDate>
-    <enclosure url="https://media.pitchfork.com/photos/6b180b3be45a4a7db51e4b59/16:9/w_1280,c_limit/Catherine%20Elicson-River%20of%20Fat2.jpg" type="image/jpeg" length="0"/>
-    <description><![CDATA[<p>​​The Empath singer’s first solo album is rooted in sturdy songwriting and memorable hooks, juxtaposing noisy experiments with stripped-down love songs.</p>
-<img src="https://media.pitchfork.com/photos/6b180b3be45a4a7db51e4b59/16:9/w_1280,c_limit/Catherine%20Elicson-River%20of%20Fat2.jpg" alt="River of Fat cover"/>
-<img src="https://media.pitchfork.com/photos/6b180b3be45a4a7db51e4b59/16:9/w_1280,c_limit/Catherine%20Elicson-River%20of%20Fat2.jpg" alt="River of Fat cover"/>]]></description>
   </item>
   </channel>
 </rss>
