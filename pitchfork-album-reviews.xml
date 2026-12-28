@@ -5,10 +5,20 @@
     <link>https://pitchfork.com/reviews/albums/</link>
     <description>Pitchfork album reviews with artist, album art, and description</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 23:32:35 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 18:42:46 GMT</lastBuildDate>
     <ttl>480</ttl>
     <atom:link href="https://pitchfork.com/reviews/albums/" rel="self" type="application/rss+xml"/>
     
+  <item>
+    <title>claire rousay / Martyna Basta – hotel room</title>
+    <link>https://pitchfork.com/reviews/albums/claire-rousay-martyna-basta-hotel-room/</link>
+    <guid isPermaLink="true">https://pitchfork.com/reviews/albums/claire-rousay-martyna-basta-hotel-room/</guid>
+    <pubDate>Mon, 28 Dec 2026 05:00:00 +0000</pubDate>
+    <enclosure url="https://media.pitchfork.com/photos/6b2031242a044feee2cc35e1/16:9/w_1280,c_limit/claire%20rousay%20&amp;amp;%20Martyna%20Basta%20-%20Hotel%20Room.jpg" type="image/jpeg" length="0"/>
+    <description><![CDATA[<p>Two artists with similarly gauzy, atmospheric styles find common ground in hushed ambient music woven from whispers, field recordings, and zither.</p>
+<img src="https://media.pitchfork.com/photos/6b2031242a044feee2cc35e1/16:9/w_1280,c_limit/claire%20rousay%20&amp;%20Martyna%20Basta%20-%20Hotel%20Room.jpg" alt="hotel room cover"/>
+<img src="https://media.pitchfork.com/photos/6b2031242a044feee2cc35e1/16:9/w_1280,c_limit/claire%20rousay%20&amp;%20Martyna%20Basta%20-%20Hotel%20Room.jpg" alt="hotel room cover"/>]]></description>
+  </item>
   <item>
     <title>Sebadoh – Harmacy (30th Anniversary Expanded Edition)</title>
     <link>https://pitchfork.com/reviews/albums/sebadoh-harmacy-30th-anniversary-expanded-edition/</link>
@@ -298,16 +308,6 @@
     <description><![CDATA[<p>The 34-track showcase from the masked Philly rapper is the work of a true original: heartfelt yet abstract, disarmingly funny and pit-in-your-stomach bleak.</p>
 <img src="https://media.pitchfork.com/photos/6b1992ed70eb4d285279143f/16:9/w_1280,c_limit/Happy%20Dranker%20The%20Clean%20Up%20Crew%20-%20Volume%201.jpg" alt="The Clean Up Crew - Volume 1 cover"/>
 <img src="https://media.pitchfork.com/photos/6b1992ed70eb4d285279143f/16:9/w_1280,c_limit/Happy%20Dranker%20The%20Clean%20Up%20Crew%20-%20Volume%201.jpg" alt="The Clean Up Crew - Volume 1 cover"/>]]></description>
-  </item>
-  <item>
-    <title>2 Chainz – Playaz Only Live Once</title>
-    <link>https://pitchfork.com/reviews/albums/2-chainz-playaz-only-live-once/</link>
-    <guid isPermaLink="true">https://pitchfork.com/reviews/albums/2-chainz-playaz-only-live-once/</guid>
-    <pubDate>Thu, 10 Dec 2026 05:02:00 +0000</pubDate>
-    <enclosure url="https://media.pitchfork.com/photos/6b1994e95a77fd4597eed923/16:9/w_1280,c_limit/3000x3000bb-100.jpg" type="image/jpeg" length="0"/>
-    <description><![CDATA[<p>Teaming with producer Statik Selektah, the Atlanta rapper sounds relaxed and self-assured on his latest album. It’s a good hang.</p>
-<img src="https://media.pitchfork.com/photos/6b1994e95a77fd4597eed923/16:9/w_1280,c_limit/3000x3000bb-100.jpg" alt="Playaz Only Live Once cover"/>
-<img src="https://media.pitchfork.com/photos/6b1994e95a77fd4597eed923/16:9/w_1280,c_limit/3000x3000bb-100.jpg" alt="Playaz Only Live Once cover"/>]]></description>
   </item>
   </channel>
 </rss>
