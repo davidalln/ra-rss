@@ -5,10 +5,20 @@
     <link>https://pitchfork.com/reviews/albums/</link>
     <description>Pitchfork album reviews with artist, album art, and description</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 02:49:43 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 16:17:20 GMT</lastBuildDate>
     <ttl>480</ttl>
     <atom:link href="https://pitchfork.com/reviews/albums/" rel="self" type="application/rss+xml"/>
     
+  <item>
+    <title>Personal Trainer – Human Assholes</title>
+    <link>https://pitchfork.com/reviews/personal-trainer-human-assholes/</link>
+    <guid isPermaLink="true">https://pitchfork.com/reviews/personal-trainer-human-assholes/</guid>
+    <pubDate>Tue, 29 Dec 2026 05:00:00 +0000</pubDate>
+    <enclosure url="https://media.pitchfork.com/photos/6b29814df632ce00d438094c/16:9/w_1280,c_limit/Personal%20Trainer%20-%20Human%20Assholes.jpg" type="image/jpeg" length="0"/>
+    <description><![CDATA[<p>The Amsterdam indie rockers’ third album packs jittery energy and extra musical flair into Willem Smit’s stories of everyman uncertainty and triumph.</p>
+<img src="https://media.pitchfork.com/photos/6b29814df632ce00d438094c/16:9/w_1280,c_limit/Personal%20Trainer%20-%20Human%20Assholes.jpg" alt="Human Assholes cover"/>
+<img src="https://media.pitchfork.com/photos/6b29814df632ce00d438094c/16:9/w_1280,c_limit/Personal%20Trainer%20-%20Human%20Assholes.jpg" alt="Human Assholes cover"/>]]></description>
+  </item>
   <item>
     <title>claire rousay / Martyna Basta – hotel room</title>
     <link>https://pitchfork.com/reviews/albums/claire-rousay-martyna-basta-hotel-room/</link>
@@ -298,16 +308,6 @@
     <description><![CDATA[<p>The New York singer and visual artist fuses deadpan comedy and surreal horror on a set of oddly compelling club tracks.</p>
 <img src="https://media.pitchfork.com/photos/6b1af5f90818b893686016af/16:9/w_1280,c_limit/Cute%20Door%20Impossible%20Moose.jpg" alt="Impossible Moose cover"/>
 <img src="https://media.pitchfork.com/photos/6b1af5f90818b893686016af/16:9/w_1280,c_limit/Cute%20Door%20Impossible%20Moose.jpg" alt="Impossible Moose cover"/>]]></description>
-  </item>
-  <item>
-    <title>HappyDranker – The Clean Up Crew - Volume 1</title>
-    <link>https://pitchfork.com/reviews/albums/happydranker-the-clean-up-crew-volume-1/</link>
-    <guid isPermaLink="true">https://pitchfork.com/reviews/albums/happydranker-the-clean-up-crew-volume-1/</guid>
-    <pubDate>Thu, 10 Dec 2026 05:03:00 +0000</pubDate>
-    <enclosure url="https://media.pitchfork.com/photos/6b1992ed70eb4d285279143f/16:9/w_1280,c_limit/Happy%20Dranker%20The%20Clean%20Up%20Crew%20-%20Volume%201.jpg" type="image/jpeg" length="0"/>
-    <description><![CDATA[<p>The 34-track showcase from the masked Philly rapper is the work of a true original: heartfelt yet abstract, disarmingly funny and pit-in-your-stomach bleak.</p>
-<img src="https://media.pitchfork.com/photos/6b1992ed70eb4d285279143f/16:9/w_1280,c_limit/Happy%20Dranker%20The%20Clean%20Up%20Crew%20-%20Volume%201.jpg" alt="The Clean Up Crew - Volume 1 cover"/>
-<img src="https://media.pitchfork.com/photos/6b1992ed70eb4d285279143f/16:9/w_1280,c_limit/Happy%20Dranker%20The%20Clean%20Up%20Crew%20-%20Volume%201.jpg" alt="The Clean Up Crew - Volume 1 cover"/>]]></description>
   </item>
   </channel>
 </rss>
