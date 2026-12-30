@@ -5,10 +5,20 @@
     <link>https://pitchfork.com/reviews/albums/</link>
     <description>Pitchfork album reviews with artist, album art, and description</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 01:13:55 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 15:51:55 GMT</lastBuildDate>
     <ttl>480</ttl>
     <atom:link href="https://pitchfork.com/reviews/albums/" rel="self" type="application/rss+xml"/>
     
+  <item>
+    <title>Fucked Up – Year of the Rooster</title>
+    <link>https://pitchfork.com/reviews/albums/fucked-up-year-of-the-rooster/</link>
+    <guid isPermaLink="true">https://pitchfork.com/reviews/albums/fucked-up-year-of-the-rooster/</guid>
+    <pubDate>Wed, 30 Dec 2026 05:00:00 +0000</pubDate>
+    <enclosure url="https://media.pitchfork.com/photos/6b255f040b097c804baab006/16:9/w_1280,c_limit/Fucked%20up-year%20of%20the%20rooster.jpg" type="image/jpeg" length="0"/>
+    <description><![CDATA[<p>The final chapter of the Canadian punks’ Zodiac series contains the most anthemic, feral, and downright beautiful music they’ve ever made—a fitting grand finale to the extravagant, ambitious project.</p>
+<img src="https://media.pitchfork.com/photos/6b255f040b097c804baab006/16:9/w_1280,c_limit/Fucked%20up-year%20of%20the%20rooster.jpg" alt="Year of the Rooster cover"/>
+<img src="https://media.pitchfork.com/photos/6b255f040b097c804baab006/16:9/w_1280,c_limit/Fucked%20up-year%20of%20the%20rooster.jpg" alt="Year of the Rooster cover"/>]]></description>
+  </item>
   <item>
     <title>Personal Trainer – Human Assholes</title>
     <link>https://pitchfork.com/reviews/personal-trainer-human-assholes/</link>
@@ -298,16 +308,6 @@
     <description><![CDATA[<p>On their first new record in three decades, the queercore trailblazers return to their well-honed mix of righteous fury and reassurance in a set of buoyant, melodic punk songs.</p>
 <img src="https://media.pitchfork.com/photos/6a394785e14e40762c5053e2/16:9/w_1280,c_limit/Team-Dresch-Furthermore.jpeg" alt="Furthermore cover"/>
 <img src="https://media.pitchfork.com/photos/6a394785e14e40762c5053e2/16:9/w_1280,c_limit/Team-Dresch-Furthermore.jpeg" alt="Furthermore cover"/>]]></description>
-  </item>
-  <item>
-    <title>Cute Door – Impossible Moose</title>
-    <link>https://pitchfork.com/reviews/albums/cute-door-impossible-moose/</link>
-    <guid isPermaLink="true">https://pitchfork.com/reviews/albums/cute-door-impossible-moose/</guid>
-    <pubDate>Fri, 11 Dec 2026 05:00:00 +0000</pubDate>
-    <enclosure url="https://media.pitchfork.com/photos/6b1af5f90818b893686016af/16:9/w_1280,c_limit/Cute%20Door%20Impossible%20Moose.jpg" type="image/jpeg" length="0"/>
-    <description><![CDATA[<p>The New York singer and visual artist fuses deadpan comedy and surreal horror on a set of oddly compelling club tracks.</p>
-<img src="https://media.pitchfork.com/photos/6b1af5f90818b893686016af/16:9/w_1280,c_limit/Cute%20Door%20Impossible%20Moose.jpg" alt="Impossible Moose cover"/>
-<img src="https://media.pitchfork.com/photos/6b1af5f90818b893686016af/16:9/w_1280,c_limit/Cute%20Door%20Impossible%20Moose.jpg" alt="Impossible Moose cover"/>]]></description>
   </item>
   </channel>
 </rss>
